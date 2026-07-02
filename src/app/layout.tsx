@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Noto_Sans_Ethiopic, Poppins } from "next/font/google";
+import { Inter, Noto_Sans_Arabic, Noto_Sans_Ethiopic, Poppins } from "next/font/google";
 import { defaultMetadata } from "@/config/site";
 import { cn } from "@/lib/utils";
 import "./globals.css";
@@ -24,6 +24,13 @@ const notoSansEthiopic = Noto_Sans_Ethiopic({
   display: "swap",
 });
 
+const notoSansArabic = Noto_Sans_Arabic({
+  variable: "--font-noto-sans-arabic",
+  subsets: ["arabic"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+});
+
 export const metadata: Metadata = defaultMetadata;
 
 export default function RootLayout({
@@ -39,6 +46,7 @@ export default function RootLayout({
         poppins.variable,
         inter.variable,
         notoSansEthiopic.variable,
+        notoSansArabic.variable,
       )}
     >
       <body className="bg-background-gray text-navy flex min-h-full flex-col font-sans">

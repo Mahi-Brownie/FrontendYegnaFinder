@@ -30,6 +30,8 @@ const config: Config = {
       },
       backgroundImage: {
         "primary-gradient": "linear-gradient(135deg, #0B5C8E 0%, #1673A6 100%)",
+        "auth-gradient":
+          "linear-gradient(135deg, #0A1B2B 0%, #10273D 100%)",
       },
     },
   },

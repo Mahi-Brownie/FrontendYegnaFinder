@@ -65,6 +65,14 @@
   font-family: var(--font-noto-sans-ethiopic), sans-serif;
 }
 
+.auth-localized :lang(am) {
+  font-family: var(--font-noto-sans-ethiopic), var(--font-poppins), sans-serif;
+}
+
+.auth-localized :lang(ar) {
+  font-family: var(--font-noto-sans-arabic), var(--font-poppins), sans-serif;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
